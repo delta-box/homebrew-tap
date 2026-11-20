@@ -16,23 +16,23 @@ class Deltabox < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/delta-box/deltabox-lite/releases/download/v0.4.3/deltabox-0.4.3-aarch64-apple-darwin.tar.gz"
-      sha256 "e78fa0ae3bc32906ac6121e6382109c55f8278654e9c71213c914b7fb8cfb4f8"
+      url "https://github.com/delta-box/deltabox-lite/releases/download/v0.4.4/deltabox-0.4.4-aarch64-apple-darwin.tar.gz"
+      sha256 "16cd65db8f403c31047d18dd80537ac71625630b6f0975c32c093a6856da28fa"
     end
     on_intel do
-      url "https://github.com/delta-box/deltabox-lite/releases/download/v0.4.3/deltabox-0.4.3-x86_64-apple-darwin.tar.gz"
-      sha256 "2ec2fda0589de3b5d94a9f8edbe2cc4feb172f97ece810292ebb78036534f8cd"
+      url "https://github.com/delta-box/deltabox-lite/releases/download/v0.4.4/deltabox-0.4.4-x86_64-apple-darwin.tar.gz"
+      sha256 "5ac471ab921678d97ad5f794991472f327778910d7979bcc8d5bf1d19377760e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/delta-box/deltabox-lite/releases/download/v0.4.3/deltabox-0.4.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b5bfabf73ea5497a2ddc1679d49e1c8ca97e8bb13674da66fa4b92f9232d9565"
+      url "https://github.com/delta-box/deltabox-lite/releases/download/v0.4.4/deltabox-0.4.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "aa78d72718f9a2429cd735cbe46f86be769f70b2825e995432f3ebfb1b0e0b80"
     end
     on_intel do
-      url "https://github.com/delta-box/deltabox-lite/releases/download/v0.4.3/deltabox-0.4.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b6e6b80e5617c0368b47a39450c69711c42e8aedcafd42c8d4ccf772d7245346"
+      url "https://github.com/delta-box/deltabox-lite/releases/download/v0.4.4/deltabox-0.4.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9e12563f7ebb6d0d2b1393d5ba858cd4d906c94b6351e886c8a46efddba9ea29"
     end
   end
 
